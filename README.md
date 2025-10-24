@@ -1,6 +1,6 @@
 # ✨ Full Stack Realtime Chat App ✨
 
-![image alt](https://github.com/rakesh612/E-Commerce-Site/blob/main/Screenshot%202025-10-10%20135918.png?raw=true)
+![image alt](https://github.com/rakesh612/Chat_App/blob/main/chat-app.png)
 
 Highlights:
 
