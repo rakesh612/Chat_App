@@ -1,5 +1,7 @@
 # ✨ Full Stack Realtime Chat App ✨
 
+![image alt](https://github.com/rakesh612/E-Commerce-Site/blob/main/Screenshot%202025-10-10%20135918.png?raw=true)
+
 Highlights:
 
 - 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI
